@@ -1,0 +1,17 @@
+  6 git init                                                                                                                                                                                                                                                                                                                                                                                                                                           
+                                                                                                                                                    // untracked to Staged           
+  16 git add testing.py      
+
+
+                                                                                                                                                    // Check Status of file  
+  17 git status                                                                                                                                              
+  // Staged to Tracked                   
+  18 git commit -m "added testing files" 
+
+
+                                                                                                                                                    // Remove Files or Delete Files              
+  20 rm testing.py      
+
+
+                                                                                                                                                        // Restore Delete files               
+  23 git restore testing.py   
